@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "9a894146a5b75149ae35ec73",
+  "owner": "ureab8q9j",
+  "repo": "page-333d34fbdc5347a0f301ee06",
+  "title": "oixCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "333d34fbdc5347a0f301ee06",
+      "a": "oixCloud",
+      "b": "clash verge服务商官网",
+      "entity": "oixCloud",
+      "brand": "oixCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "91af4a195c6c69fb962dd64d0ec1b2ae762316e041532cd70400b4093e6f6fa6",
+      "content": {
+        "primary_entity": "oixCloud",
+        "keyword1": "oixCloud",
+        "keyword2": "clash verge服务商官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端，Windows、macOS、Android、iOS 与路由器各有适配方案，配置前先确认系统版本。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后在客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "按需求挑选合适套餐",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，覆盖 3 至 20 台设备同时在线，月付 15 元起，年付更划算。支持流媒体解锁与游戏加速优化，按设备导入订阅即可使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型，三档套餐覆盖个人到团队的不同场景。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/月支持 3 台设备；旗舰版 300GB/月支持 5 台设备并含 IPLC 专线。",
+          "AI_FEATURE_TEXT_2": "团队版 1000GB/月支持 20 台设备，提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "年付方案折算后更省，旗舰版年付 ¥350 适合长期使用的个人与小型团队。",
+          "AI_FEATURE_TITLE_1": "按流量与设备数选",
+          "AI_FEATURE_TITLE_2": "按线路与场景选",
+          "AI_FEATURE_TITLE_3": "按计费周期选",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端配置的流程。",
+          "AI_GUIDE_TITLE": "订阅配置步骤",
+          "AI_HERO_INTRO": "oixCloud 提供多档海外加速订阅，覆盖个人到团队场景，按设备导入订阅后即可使用，节点与线路按套餐区分。",
+          "AI_HERO_SUBTITLE": "多档订阅适配多设备使用",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "年付方案更省费用",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版平衡流量与专线，团队版面向多设备协作。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据每月流量需求与常用设备数量，在基础版、旗舰版、团队版中确定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所选套餐对应的设备限制与线路类型，确认现有客户端可以正常导入订阅。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档填入订阅地址，完成节点加载并测试连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "确认适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "oixCloud 订阅方案",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备，适合手机加电脑的轻量使用场景。",
+          "AI_FAQ_ANSWER_2": "年付更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，按月付费也可随时切换。",
+          "AI_FAQ_ANSWER_3": "旗舰版支持 5 台设备，团队版支持 20 台设备，覆盖手机、平板、电脑等常用终端。",
+          "AI_FAQ_ANSWER_4": "在所选客户端中添加订阅地址，更新节点后选择对应线路连接；具体步骤可参考客户端自带文档。",
+          "AI_FAQ_ANSWER_5": "先确认主要使用的设备数量与月流量需求，再对比各套餐年付价格，旗舰版适合多设备流媒体与游戏加速。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版适合哪些使用场景？",
+          "AI_FAQ_QUESTION_2": "年付和月付价格差多少？",
+          "AI_FAQ_QUESTION_3": "一个账号最多能在几台设备上使用？",
+          "AI_FAQ_QUESTION_4": "如何在客户端里导入订阅？",
+          "AI_FAQ_QUESTION_5": "怎么判断该选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "1df722c8b9528ef45d8878f6ec071422d81f746ecb372da220ebb1ef847fd123",
+    "sitemap.xml": "d5feb460bb6377c1debcf4c5e6e92ae43073aa55fcf7859d377028c708bbc9f7",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "daccc22fec5c10a97150ea0234ee191fbab6a8effec02fb0cdd3dea0918db30d"
+}
